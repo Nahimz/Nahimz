@@ -37,8 +37,7 @@ I'm passionate about building efficient and scalable software solutions. Current
 ![Git](https://img.shields.io/badge/Git-2b2b2b?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-2b2b2b?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-2b2b2b?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2b2b2b?style=flat-square&logo=eclipseide&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-2b2b2b?style=flat-square&logo=googlecloud&logoColor=white)
+
 
 ---
 
